@@ -63,8 +63,14 @@
       "price": null
     }
   ],
-  "extremes": {},
-  "last_bar_date": null,
+  "extremes": {
+    "high": 3689.08,
+    "high_on": "2026-11-23",
+    "low": 3426.48,
+    "low_on": "2026-11-25",
+    "last_close": 3654.41
+  },
+  "last_bar_date": "2026-11-27",
   "instrument_offset": 0.0,
   "context": {
     "regime": "Liquidità in espansione · Reflazione",

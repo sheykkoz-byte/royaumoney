@@ -62,7 +62,9 @@ def _parse_value(s: str) -> float | None:
 class FredClient:
     def __init__(self, api_key: str = "", client: httpx.Client | None = None):
         self.api_key = api_key
-        self.client = client or httpx.Client(headers={"User-Agent": "royaumoney-data/0.1"})
+        # httpx's default User-Agent: since late November 2026 FRED drops connections that
+        # announce a custom one ("royaumoney-data/0.1" timed out on every series).
+        self.client = client or httpx.Client()
 
     @property
     def has_key(self) -> bool:
